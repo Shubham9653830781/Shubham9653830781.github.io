@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubham Meena · Model Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--p:#11151b;--p2:#161b23;--ink:#e8ecf1;--soft:#8a94a0;--dim:#4b5461;--rule:#1e242d;
+--sense:#6aa8ff;--model:#a98bff;--ctrl:#3fd1a0;--data:#9aa3ad;--out:#f0c050;
+--mono:'IBM Plex Mono',ui-monospace,monospace;--sans:'IBM Plex Sans',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#ffffff0d 1px,transparent 1px);background-size:22px 22px;z-index:0}
+a{color:inherit;text-decoration:none}
+.w{max-width:1280px;margin:auto;padding:0 32px;position:relative;z-index:1}
+.tag{font:500 12.5px var(--mono);color:var(--soft)}
+.tag b{color:var(--model);font-weight:500}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:700px){.w{padding:0 18px}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(11,13,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:58px;gap:18px}
+nav .nm{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:center}
+nav .nm i{display:grid;grid-template-columns:repeat(3,5px);gap:2px}
+nav .nm i s{width:5px;height:5px;border-radius:50%;background:var(--model)}
+nav .nm i s:nth-child(2n){background:var(--sense)}
+nav ul{display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none}
+nav li{flex:none}
+nav ul a{display:block;font:500 12.5px var(--mono);color:var(--soft);padding:7px 11px;border-radius:6px}
+nav ul a:hover,nav ul a.on{color:var(--ink);background:var(--p2)}
+@media(max-width:760px){nav .w{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px}nav ul{width:100%}}
+</style>
+<nav><div class="w"><a class="nm" href="#top"><i><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s></i>Shubham Meena</a><ul id="nav"></ul></div></nav>
+
+<style>
+#top{padding:56px 0 40px;position:relative;z-index:1}
+.hg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:24px;align-items:center;min-height:calc(100svh - 160px)}
+h1{font-weight:600;font-size:clamp(42px,5.6vw,78px);line-height:1;letter-spacing:-.035em}
+h1 span{color:var(--soft);font-weight:300}
+.hero p{color:var(--soft);font-size:18px;max-width:42ch;margin:22px 0 28px}
+.hero p b{color:var(--ink);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 14px var(--mono);padding:12px 18px;border-radius:8px;border:1px solid var(--rule);background:var(--p);margin:0 8px 8px 0;transition:border-color .2s}
+.btn:hover{border-color:var(--model)}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.netw{position:relative;aspect-ratio:1.25/1;width:100%}
+#net{width:100%;height:100%;display:block}
+.netcap{display:flex;justify-content:space-between;font:12px var(--mono);color:var(--dim);margin-top:6px;gap:10px;flex-wrap:wrap}
+.netcap b{color:var(--soft);font-weight:400}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin-top:36px;background:var(--rule);gap:1px}
+.meta div{background:var(--p);padding:18px 20px}
+.meta b{display:block;font-weight:600;font-size:30px;letter-spacing:-.02em;line-height:1.1}
+.meta span{font:12.5px var(--mono);color:var(--soft)}
+@media(max-width:900px){.hg{grid-template-columns:1fr;min-height:0}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header id="top"><div class="w">
+  <div class="hg">
+    <div class="hero">
+      <div class="tag" style="margin-bottom:18px">model: <b>shubham_meena</b> · IIT (BHU) Varanasi</div>
+      <h1>Data scientist <span>building networks that see, predict and fly.</span></h1>
+      <p>I design <b>machine learning systems</b> end to end, from forecasting and fraud models to <b>vision pipelines running on autonomous drones</b>. Every project below is drawn as its own architecture.</p>
+      <a class="btn p" href="#projects">View architectures →</a><a class="btn" href="https://github.com/Shubham9653830781" target="_blank" rel="noopener">GitHub</a><a class="btn" href="#contact">Contact</a>
+    </div>
+    <div>
+      <div class="netw"><canvas id="net" aria-label="Animated neural network: skills as inputs, roles as outputs"></canvas></div>
+      <div class="netcap"><span>input: <b>skills</b></span><span>hidden: <b>projects · internships</b></span><span>output: <b>roles</b></span></div>
+    </div>
+  </div>
+  <div class="meta" id="meta"></div>
+</div></header>
+
+<style>
+section{padding:96px 0;position:relative;z-index:1;border-top:1px solid var(--rule)}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:40px}
+.sh h2{font-weight:600;font-size:clamp(30px,3.6vw,46px);letter-spacing:-.03em;line-height:1.05}
+.sh .tag{margin-bottom:10px;display:block}
+.sh p{color:var(--soft);max-width:52ch}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font:12.5px var(--mono);color:var(--soft)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--c);background:color-mix(in srgb,var(--c) 20%,transparent)}
+.arch{width:100%;height:auto;display:block;min-width:600px}
+.arch text{font-family:var(--sans)}
+.arch .lbl{font-size:12.5px;fill:var(--ink);font-weight:500}
+.arch .sub{font:10.5px var(--mono);fill:var(--soft)}
+.arch .ed{fill:none;stroke:#ffffff1f;stroke-width:1.3}
+.arch .fl{fill:none;stroke-width:1.6;stroke-dasharray:3 11;stroke-linecap:round;animation:flow 1.3s linear infinite}
+.arch .sk{stroke-dasharray:4 5;stroke:#ffffff30}
+@keyframes flow{to{stroke-dashoffset:-14}}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px}
+.about .card{padding:30px}
+.card{background:var(--p);border:1px solid var(--rule);border-radius:12px}
+.about p{color:#c3cad3;margin-bottom:12px;font-size:17px}
+.about p b{color:var(--ink);font-weight:500}
+.kv div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.kv div:last-child{border:0}
+.kv span:first-child{font:13px var(--mono);color:var(--soft)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about" data-n="input"><div class="w">
+  <div class="sh"><div><span class="tag">layer 0 · <b>Input</b></span><h2>About</h2></div></div>
+  <div class="about">
+    <div class="card"><p>I'm a <b>B.Tech student at IIT (BHU) Varanasi</b>, working where data science, computer vision and autonomous drones meet.</p><p>On the ground I build forecasting, risk and fraud models, segmentation and detection networks, and agentic LLM apps. In the air I build drones that find disaster survivors, track wildlife at the edge and follow people by their pose.</p><p>That work has earned a <b>patent</b>, the <b>NIDAR'25 Ignite Prize</b> and recognition from the <b>Indian Army</b>.</p></div>
+    <div class="card kv" style="padding:14px 26px"><div><span>institute</span><span>IIT (BHU) Varanasi</span></div><div><span>degree</span><span>B.Tech, Chemical Engineering</span></div><div><span>graduating</span><span>2027</span></div><div><span>domains</span><span>ML · Vision · UAV autonomy · GenAI</span></div><div><span>home</span><span>Bharatpur, Rajasthan</span></div><div><span>status</span><span style="color:var(--ctrl)">open to roles</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.pj{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.5fr);gap:0;margin-bottom:22px;overflow:hidden}
+.pj.hide{display:none}
+.pj .txt{padding:28px;border-right:1px solid var(--rule);display:flex;flex-direction:column}
+.pj .dom{font:500 12px var(--mono);color:var(--c);display:flex;align-items:center;gap:8px}
+.pj .dom::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.pj h3{font-weight:600;font-size:24px;letter-spacing:-.02em;line-height:1.15;margin:10px 0 4px}
+.pj .s2{color:var(--soft);font-size:14.5px}
+.pj .mt{display:flex;gap:22px;margin:20px 0;flex-wrap:wrap}
+.pj .mt b{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.pj .mt span{font:11.5px var(--mono);color:var(--soft)}
+.pj p{color:#c3cad3;font-size:15px;flex:1}
+.pj .st{font:12px/1.7 var(--mono);color:var(--soft);margin-top:16px}
+.pj .gh{margin-top:14px;font:500 13px var(--mono);color:var(--ink);border-bottom:1px solid var(--dim);align-self:flex-start;padding-bottom:2px}
+.pj .gh:hover{border-color:var(--ink)}
+.pj .dg{padding:18px 18px 10px;background:linear-gradient(var(--p2),var(--p));display:flex;flex-direction:column;justify-content:center}
+.pj .dg .tag{display:flex;justify-content:space-between;margin-bottom:6px;font-size:11.5px}
+@media(max-width:960px){.pj{grid-template-columns:1fr}.pj .txt{border-right:0;border-bottom:1px solid var(--rule)}}
+.fil{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:26px}
+.fil button{font:500 13px var(--mono);color:var(--soft);background:var(--p);border:1px solid var(--rule);border-radius:7px;padding:9px 14px;min-height:40px;cursor:pointer}
+.fil button:hover{color:var(--ink)}
+.fil button.on{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+.fil button:focus-visible{outline:2px solid var(--model);outline-offset:2px}
+.also{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:28px;font-size:14.5px;color:var(--soft)}
+.also b{color:var(--ink);font-weight:500}
+.also a:hover{color:var(--ink)}
+</style>
+<section id="experience" data-n="dense"><div class="w">
+  <div class="sh"><div><span class="tag">layer 1 · <b>Dense</b> · industry</span><h2>Experience</h2></div><p>Two internships, each drawn as the system I built.</p></div>
+  <div id="exp"></div>
+</div></section>
+
+<section id="projects" data-n="conv"><div class="w">
+  <div class="sh"><div><span class="tag">layer 2 · <b>Conv</b> · projects</span><h2>Projects, as architectures</h2></div>
+    <div class="legend"><span><i style="--c:var(--sense)"></i>sensing / input</span><span><i style="--c:var(--model)"></i>model</span><span><i style="--c:var(--ctrl)"></i>control / serving</span><span><i style="--c:var(--data)"></i>data</span><span><i style="--c:var(--out)"></i>output</span></div></div>
+  <div class="fil" id="fil"></div>
+  <div id="pj"></div>
+  <div class="also" id="also"></div>
+</div></section>
+
+<style>
+.rc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc .card{padding:24px;position:relative}
+.rc .card:first-child{grid-column:span 2;background:linear-gradient(135deg,#1a1530,var(--p) 70%);border-color:#a98bff44}
+.rc .k{font:500 12px var(--mono);color:var(--out)}
+.rc h3{font-weight:600;font-size:20px;letter-spacing:-.02em;margin:8px 0 6px;line-height:1.2}
+.rc .card:first-child h3{font-size:clamp(24px,3vw,34px)}
+.rc p{color:var(--soft);font-size:14.5px}
+.ld{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.ld .card{padding:24px}
+.ld h4{font-weight:600;font-size:18px}
+.ld .tag{display:block;margin:4px 0 10px}
+.ld p{color:var(--soft);font-size:14.5px}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sk .card{padding:22px}
+.sk h4{font:500 13px var(--mono);color:var(--model);margin-bottom:12px}
+.sk p{display:flex;flex-wrap:wrap;gap:6px}
+.sk p span{font-size:13.5px;background:var(--p2);border:1px solid var(--rule);border-radius:6px;padding:3px 9px}
+@media(max-width:960px){.rc,.ld,.sk{grid-template-columns:1fr}.rc .card:first-child{grid-column:auto}}
+</style>
+<section id="recognition" data-n="output"><div class="w">
+  <div class="sh"><div><span class="tag">layer 3 · <b>Output</b></span><h2>Recognition</h2></div></div>
+  <div class="rc" id="rc"></div>
+  <div class="ld" id="ld"></div>
+</div></section>
+
+<section id="skills" data-n="weights"><div class="w">
+  <div class="sh"><div><span class="tag">parameters · <b>weights</b></span><h2>Skills</h2></div></div>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+#contact{padding:110px 0 50px}
+.ct{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:end;padding:40px}
+.ct h2{font-weight:600;font-size:clamp(34px,4.8vw,64px);letter-spacing:-.035em;line-height:1.02}
+.ct h2 span{color:var(--soft);font-weight:300}
+.ct .mail{font:14px var(--mono);color:var(--soft);margin-top:14px;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:56px;font:12px var(--mono);color:var(--dim)}
+@media(max-width:860px){.ct{grid-template-columns:1fr;padding:26px}}
+</style>
+<section id="contact" data-n="inference"><div class="w">
+  <div class="card ct">
+    <div><span class="tag">model.predict(<b>your_problem</b>)</span><h2 style="margin-top:10px">Let's build something <span>that needs to see, predict or fly.</span></h2></div>
+    <div><a class="btn p" href="mailto:shubhambadgotiya8801@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/shubham-meena-936a492a2" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Shubham9653830781" target="_blank" rel="noopener">GitHub</a><div class="mail">shubhambadgotiya8801@gmail.com</div></div>
+  </div>
+  <footer><span>© 2026 Shubham Meena</span><span>open to data science, ML and computer vision roles</span></footer>
+</div></section>
+
+<script>
+{
+const D={gh:'https://github.com/Shubham9653830781'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const K={s:'var(--sense)',m:'var(--model)',c:'var(--ctrl)',d:'var(--data)',o:'var(--out)'};
+
+/* ---------- architecture renderer ---------- */
+function ext(o){switch(o.s){case't':return[o.w/2+6,o.h/2+6];case'q':return[26,24];case'c':return[o.w/2,o.w/2];case'tr':return[30,22];case'sk':return[20,30];default:return[o.w/2,o.h/2]}}
+function arch(A){
+  const H=A.h||240,N={};A.n.forEach(o=>{o.s=o.s||'b';o.k=o.k||'m';o.w=o.w||(o.s==='c'?40:o.s==='t'?34:o.s==='d'?84:88);o.h=o.h||(o.s==='t'?50:o.sub&&o.s==='b'?44:o.s==='d'?44:34);N[o.id]=o});
+  let E='',F='';
+  A.e.forEach(([a,b,t],i)=>{const p=N[a],q=N[b],[pw,ph]=ext(p),[qw,qh]=ext(q);let d;
+    if(t==='s'){const y=Math.min(p.y-ph,q.y-qh)-26;d=`M${p.x} ${p.y-ph} C${p.x} ${y} ${q.x} ${y} ${q.x} ${q.y-qh}`}
+    else if(t==='l'){const lb=o=>o.s==='q'?(o.sub?34:20):o.s==='t'?(o.sub?36:22):0,a=p.y+ph+lb(p),b=q.y+qh+lb(q),y=Math.max(a,b)+62;d=`M${p.x} ${a} C${p.x} ${y} ${q.x} ${y} ${q.x} ${b}`}
+    else{const dx=q.x-p.x,dy=q.y-p.y;
+      if(Math.abs(dx)>=Math.abs(dy)*.7){const sx=p.x+Math.sign(dx)*pw,ex=q.x-Math.sign(dx)*qw,m=(sx+ex)/2;d=`M${sx} ${p.y} C${m} ${p.y} ${m} ${q.y} ${ex} ${q.y}`}
+      else{const sy=p.y+Math.sign(dy)*ph,ey=q.y-Math.sign(dy)*qh,m=(sy+ey)/2;d=`M${p.x} ${sy} C${p.x} ${m} ${q.x} ${m} ${q.x} ${ey}`}}
+    E+=`<path class="ed${t==='s'?' sk':''}" d="${d}"/>`;
+    F+=`<path class="fl" d="${d}" stroke="${K[q.k]}" style="animation-delay:${-(i*.23)%1.3}s"/>`});
+  let V='';
+  A.n.forEach(o=>{const c=K[o.k],x=o.x,y=o.y,w=o.w,h=o.h,lab=esc(o.t||''),sub=o.sub?esc(o.sub):'';
+    const under=(dy)=>`<text class="lbl" x="${x}" y="${y+dy+15}" text-anchor="middle">${lab}</text>${sub?`<text class="sub" x="${x}" y="${y+dy+29}" text-anchor="middle">${sub}</text>`:''}`;
+    if(o.s==='b')V+=`<rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="7" fill="#11151b" stroke="${c}" stroke-width="1.3"/><rect x="${x-w/2}" y="${y-h/2}" width="3" height="${h}" rx="1.5" fill="${c}"/><text class="lbl" x="${x+1}" y="${y+(sub?-2:4.5)}" text-anchor="middle">${lab}</text>${sub?`<text class="sub" x="${x+1}" y="${y+13}" text-anchor="middle">${sub}</text>`:''}`;
+    else if(o.s==='t'){for(let i=2;i>=0;i--)V+=`<rect x="${x-w/2+i*4}" y="${y-h/2-i*4}" width="${w}" height="${h}" rx="3" fill="${c}" fill-opacity="${.08+.06*(2-i)}" stroke="${c}" stroke-opacity="${.5+.25*(2-i)}" stroke-width="1.1"/>`;V+=under(h/2+4)}
+    else if(o.s==='c')V+=`<circle cx="${x}" cy="${y}" r="${w/2}" fill="#11151b" stroke="${c}" stroke-width="1.4"/><circle cx="${x}" cy="${y}" r="${w/2-5}" fill="${c}" fill-opacity=".12"/>`+(o.in?`<text class="lbl" x="${x}" y="${y+4.5}" text-anchor="middle">${lab}</text>`:under(w/2));
+    else if(o.s==='d')V+=`<path d="M${x-w/2} ${y-h/2+6}v${h-12}a${w/2} 6 0 0 0 ${w} 0v-${h-12}" fill="#11151b" stroke="${c}" stroke-width="1.2"/><ellipse cx="${x}" cy="${y-h/2+6}" rx="${w/2}" ry="6" fill="#161b23" stroke="${c}" stroke-width="1.2"/><text class="lbl" x="${x}" y="${y+6}" text-anchor="middle">${lab}</text>${sub?`<text class="sub" x="${x}" y="${y+h/2+16}" text-anchor="middle">${sub}</text>`:''}`;
+    else if(o.s==='q')V+=`<g stroke="${c}" stroke-width="1.6" fill="none"><path d="M${x-15} ${y-15}L${x+15} ${y+15}M${x+15} ${y-15}L${x-15} ${y+15}"/>${[[-1,-1],[1,-1],[-1,1],[1,1]].map(([a,b])=>`<circle cx="${x+a*17}" cy="${y+b*17}" r="8"/>`).join('')}<rect x="${x-6}" y="${y-7}" width="12" height="14" rx="3" fill="${c}" fill-opacity=".25"/></g>`+under(22);
+    else if(o.s==='tr'){[-20,0,20].forEach(dx=>{const tx=x+dx;V+=`<g stroke="${c}" stroke-width="1.2" fill="#11151b"><path d="M${tx} ${y-14}L${tx-7} ${y}M${tx} ${y-14}L${tx+7} ${y}M${tx-7} ${y}L${tx-10} ${y+13}M${tx-7} ${y}L${tx-3} ${y+13}M${tx+7} ${y}L${tx+10} ${y+13}" fill="none"/><circle cx="${tx}" cy="${y-14}" r="3.2"/><circle cx="${tx-7}" cy="${y}" r="2.6"/><circle cx="${tx+7}" cy="${y}" r="2.6"/></g>`});V+=under(16)}
+    else if(o.s==='sk'){V+=`<g stroke="${c}" stroke-width="1.4" fill="${c}"><path fill="none" d="M${x} ${y-16}V${y+6}M${x-14} ${y-8}H${x+14}M${x-14} ${y-8}L${x-18} ${y+6}M${x+14} ${y-8}L${x+18} ${y+6}M${x-7} ${y+6}H${x+7}M${x-7} ${y+6}L${x-9} ${y+26}M${x+7} ${y+6}L${x+9} ${y+26}"/>${[[0,-24],[0,-16],[-14,-8],[14,-8],[-18,6],[18,6],[-7,6],[7,6],[-9,26],[9,26]].map(([a,b])=>`<circle cx="${x+a}" cy="${y+b}" r="2.6"/>`).join('')}<circle cx="${x}" cy="${y-24}" r="6" fill="none"/></g>`+under(28)}
+  });
+  const cap=(A.cap||[]).map(c=>`<text class="sub" x="${c[0]}" y="${c[1]}" text-anchor="middle" style="fill:var(--dim)">${esc(c[2])}</text>`).join('');
+  return `<svg class="arch" viewBox="0 0 680 ${H}" role="img" aria-label="${esc(A.alt||'architecture diagram')}">${E}${F}${V}${cap}</svg>`}
+
+/* ---------- content ---------- */
+const EXP=[
+ {co:'Xylofy AI',role:'Data Science Intern',when:'Jun – Jul 2026 · Remote',dom:'Forecasting & risk',c:'var(--model)',
+  m:[['18.9%','MAPE'],['61.7%','recall'],['11','anomalous weeks']],
+  d:'Built sales forecasts with SARIMA, Prophet and XGBoost, a risk classifier on an imbalanced target, and demand segmentation for inventory planning.',
+  st:'Python · SARIMA · Prophet · XGBoost · Isolation Forest · K-Means',
+  a:{alt:'Forecasting and anomaly pipeline',n:[{id:'s',x:58,y:120,s:'d',k:'d',t:'Sales',sub:'weekly series'},{id:'a',x:200,y:48,t:'SARIMA'},{id:'b',x:200,y:120,t:'Prophet'},{id:'x',x:200,y:192,s:'tr',t:'XGBoost'},{id:'f',x:350,y:120,k:'o',t:'Forecast',sub:'MAPE 18.9%',w:96},{id:'i',x:500,y:56,t:'Isolation Forest',w:112},{id:'k',x:500,y:184,t:'K-Means',sub:'demand segments',w:112},{id:'p',x:625,y:120,k:'o',t:'Inventory',sub:'plan',w:80}],
+   e:[['s','a'],['s','b'],['s','x'],['a','f'],['b','f'],['x','f'],['f','i'],['f','k'],['i','p'],['k','p']]}},
+ {co:'DNA Automation',role:'Industrial Automation Intern',when:'Dec 2025 – Jan 2026 · Faridabad',dom:'Industrial IoT',c:'var(--ctrl)',
+  m:[['4','core modules'],['Real-time','telemetry']],
+  d:'Designed and built IADP, a web IoT platform that streams PLC data over MQTT and Node-RED into Firebase for live dashboards, alarms and remote monitoring.',
+  st:'PLC · MQTT · Node-RED · Firebase · Web dashboards',
+  a:{alt:'Industrial IoT data flow',n:[{id:'p',x:58,y:120,k:'s',t:'PLCs',sub:'machines'},{id:'m',x:180,y:120,k:'c',t:'MQTT',sub:'broker'},{id:'n',x:305,y:120,k:'c',t:'Node-RED',sub:'flows'},{id:'f',x:430,y:120,s:'d',k:'d',t:'Firebase'},{id:'a',x:600,y:48,k:'o',t:'Dashboards',w:114},{id:'b',x:600,y:120,k:'o',t:'Alarms',w:114},{id:'r',x:600,y:192,k:'o',t:'Remote monitor',w:114}],
+   e:[['p','m'],['m','n'],['n','f'],['f','a'],['f','b'],['f','r']]}}
+];
+const PJ=[
+ {t:'Disaster Management Drone',sub:'NIDAR\'25 · dual-drone system · patented',dom:'drone',m:[['Ignite','Prize, NIDAR\'25'],['2','drones'],['Patent','filed']],repo:'Medical-Dignostic-Drone',
+  d:'Live drone video goes through a detector and tracker; survivors are geolocated by GPS and the mission planner sends a scout and a payload drone over MAVLink.',st:'ROS 2 · Pixhawk · OpenCV · YOLO · MAVLink · GPS',arch:'drone autonomy stack',
+  a:{alt:'Dual drone disaster response architecture',n:[{id:'c',x:52,y:120,k:'s',t:'Camera',sub:'live feed',w:78},{id:'y',x:158,y:120,s:'t',t:'Detector',sub:'YOLO'},{id:'k',x:262,y:120,t:'Tracker',w:78},{id:'g',x:368,y:120,k:'c',t:'GPS geolocate',w:100},{id:'p',x:482,y:120,k:'c',t:'Mission planner',sub:'ROS 2 · MAVLink',w:118},{id:'a',x:615,y:50,s:'q',k:'o',t:'Drone A',sub:'scout'},{id:'b',x:615,y:172,s:'q',k:'o',t:'Drone B',sub:'payload drop'}],
+   e:[['c','y'],['y','k'],['k','g'],['g','p'],['p','a'],['p','b']]}},
+ {t:'Medical Vitals Detection',sub:'Semi-supervised segmentation + detection + OCR',dom:'cv',m:[['0.986','val mIoU'],['87%','mAP']],repo:'Medical-Vitals-Detection',
+  d:'A U-Net trained with unsupervised data augmentation and a custom KL loss segments the monitor screen; OpenCV rectifies it, YOLOv5-nano finds each vital and OCR reads the number.',st:'PyTorch · U-Net · UDA · OpenCV · YOLOv5 · OCR',arch:'U-Net → detector → OCR',
+  a:{alt:'U-Net encoder decoder with skip connections, then detection and OCR',h:250,n:[{id:'e1',x:34,y:84,s:'t',w:16,h:84,k:'s',t:'image'},{id:'e2',x:84,y:124,s:'t',w:20,h:56},{id:'e3',x:134,y:160,s:'t',w:24,h:34},{id:'bn',x:186,y:186,s:'t',w:28,h:20,t:'bottleneck'},{id:'d3',x:238,y:160,s:'t',w:24,h:34},{id:'d2',x:288,y:124,s:'t',w:20,h:56},{id:'d1',x:338,y:84,s:'t',w:16,h:84,t:'mask'},{id:'w',x:440,y:84,k:'c',t:'OpenCV warp',sub:'convex hull',w:104},{id:'v',x:556,y:84,s:'t',w:36,h:36,t:'YOLOv5n'},{id:'o',x:632,y:84,t:'OCR',w:56},{id:'r',x:556,y:200,k:'o',t:'HR · SpO₂ · BP',w:120}],
+   e:[['e1','e2'],['e2','e3'],['e3','bn'],['bn','d3'],['d3','d2'],['d2','d1'],['e1','d1','s'],['e2','d2','s'],['e3','d3','s'],['d1','w'],['w','v'],['v','o'],['o','r']],cap:[[186,236,'U-Net · KL-consistency loss']]}},
+ {t:'WildHawk 1.0',sub:'Edge-AI wildlife surveillance drone · Inter IIT 13.0',dom:'drone',m:[['On-board','inference'],['PX4','autopilot']],repo:'WildHawk_1.0',
+  d:'A TFLite MobileNet runs on a Raspberry Pi to detect and track animals mid-flight; tracking commands travel over ROS 2 / DDS to the PX4 autopilot.',st:'TFLite · MobileNet · Raspberry Pi · ROS 2 · DDS · PX4',arch:'edge drone stack',
+  a:{alt:'Edge AI drone architecture',n:[{id:'c',x:52,y:110,k:'s',t:'Pi camera',w:80},{id:'m',x:160,y:110,s:'t',t:'MobileNet',sub:'TFLite · depthwise'},{id:'t',x:272,y:110,t:'Tracker',w:80},{id:'r',x:384,y:110,k:'c',t:'ROS 2 · DDS',w:96},{id:'p',x:500,y:110,k:'c',t:'PX4',sub:'flight control',w:96},{id:'q',x:616,y:110,s:'q',k:'o',t:'Quad',sub:'autonomous'}],
+   e:[['c','m'],['m','t'],['t','r'],['r','p'],['p','q'],['q','c','l']],h:256}},
+ {t:'FRADEX',sub:'Loan fraud detection · American Express Challenge 2024',dom:'ml',m:[['0.98','F1'],['62K','applications'],['0.58%','fraud rate']],repo:'FRADEX-main',
+  d:'Risk-score EDA and clustering on 61 banking features, an explainable 3-rule strategy that cut misclassified applications from 1,913 to 1,316, and XGBoost to test which signals carry predictive power.',st:'Python · Pandas · K-Means · XGBoost',arch:'rules + tree ensemble',
+  a:{alt:'Fraud detection pipeline with rule strategy and tree ensemble',n:[{id:'x',x:58,y:120,s:'d',k:'d',t:'62K apps',sub:'61 features'},{id:'e',x:178,y:120,t:'EDA',sub:'risk scores',w:84},{id:'k',x:300,y:52,s:'c',t:'K-Means'},{id:'r',x:300,y:184,k:'c',t:'3-rule strategy',sub:'explainable',w:112},{id:'g',x:440,y:120,s:'tr',t:'XGBoost'},{id:'f',x:548,y:120,s:'c',k:'o',w:44,t:'fraud?',in:1},{id:'s',x:632,y:120,k:'o',t:'F1 0.98',w:66}],
+   e:[['x','e'],['e','k'],['e','r'],['k','g'],['r','g'],['g','f'],['f','s']]}},
+ {t:'SupplyPulse-AI',sub:'Supply-chain prediction and simulation',dom:'ml',m:[['0.9991','R², cost'],['95.3%','disruption acc.'],['8','model heads']],repo:'SupplyPulse-AI',
+  d:'Eight XGBoost pipelines share 40 leakage-safe features from 180K+ shipments, one per target. SHAP explains each prediction and a what-if simulator tests cost, ETA and delay risk.',st:'XGBoost · SHAP · Streamlit',arch:'multi-head gradient boosting',
+  a:{alt:'Multi target XGBoost architecture with SHAP and simulator',n:[{id:'d',x:58,y:120,s:'d',k:'d',t:'Shipments',sub:'180K+'},{id:'f',x:178,y:120,t:'40 features',sub:'leakage-safe',w:104},{id:'h1',x:318,y:34,s:'tr',t:'cost'},{id:'h2',x:318,y:96,s:'tr',t:'ETA'},{id:'h3',x:318,y:158,s:'tr',t:'delay'},{id:'h4',x:318,y:218,s:'tr',t:'health'},{id:'s',x:470,y:120,k:'c',t:'SHAP',sub:'explain'},{id:'w',x:610,y:120,k:'o',t:'What-if sim',sub:'4 levers',w:100}],
+   e:[['d','f'],['f','h1'],['f','h2'],['f','h3'],['f','h4'],['h1','s'],['h2','s'],['h3','s'],['h4','s'],['s','w']],h:270,cap:[[318,266,'×8 targets']]}},
+ {t:'SafeSpace',sub:'Agentic mental-health companion',dom:'genai',m:[['3','agent tools'],['2','channels']],repo:'safespace-ai-therapist',
+  d:'A LangGraph ReAct agent reasons in a loop, calling tools for guidance, crisis escalation and therapist search. MedGemma 4B runs locally on Ollama with a Groq fallback, behind FastAPI for web and WhatsApp.',st:'LangGraph · Ollama · MedGemma · Groq · FastAPI · Twilio',arch:'ReAct agent graph',
+  a:{alt:'LangGraph agent architecture with tools',h:260,n:[{id:'u',x:40,y:110,s:'c',k:'s',t:'User'},{id:'w',x:140,y:56,k:'s',t:'Streamlit',w:84},{id:'z',x:140,y:164,k:'s',t:'WhatsApp',w:84},{id:'a',x:255,y:110,k:'c',t:'FastAPI',w:80},{id:'g',x:385,y:110,t:'ReAct agent',sub:'LangGraph',w:110,h:50},{id:'l',x:385,y:222,t:'MedGemma 4B',sub:'Ollama · Groq',w:116},{id:'t1',x:592,y:40,k:'o',t:'Guidance',w:112},{id:'t2',x:592,y:110,k:'o',t:'Crisis escalation',w:112},{id:'t3',x:592,y:180,k:'o',t:'Therapist search',w:112}],
+   e:[['u','w'],['u','z'],['w','a'],['z','a'],['a','g'],['g','l'],['g','t1'],['g','t2'],['g','t3'],['t2','g','s']]}},
+ {t:'Pose-Following Drone',sub:'Human tracking from body pose',dom:'drone',m:[['33','landmarks'],['Real-time','control']],repo:'Pose-Movement-Project',
+  d:'MediaPipe pose landmarks become velocity commands; motion is tracked in every direction and distance is estimated from shoulder width.',st:'MediaPipe · OpenCV · Python',arch:'pose → control loop',
+  a:{alt:'Pose estimation to drone control loop',n:[{id:'c',x:58,y:110,k:'s',t:'Camera',w:80},{id:'m',x:176,y:110,s:'t',t:'MediaPipe',sub:'pose'},{id:'s',x:296,y:104,s:'sk',k:'m',t:'33 landmarks'},{id:'v',x:440,y:110,k:'c',t:'Velocity ctrl',sub:'depth via shoulders',w:150},{id:'q',x:610,y:110,s:'q',k:'o',t:'Drone',sub:'follows'}],
+   e:[['c','m'],['m','s'],['s','v'],['v','q'],['q','c','l']]}},
+ {t:'Log Anomaly Detection',sub:'Hackathon · sequence classifier',dom:'ml',m:[['93.89','F1'],['128','LSTM units']],repo:'',
+  d:'Log lines become 50-token sequences with 16-dimensional embeddings; a 128-unit bidirectional LSTM with 0.2 dropout classifies each log as normal or anomalous.',st:'TensorFlow · Keras · BiLSTM · NLP',arch:'embedding → BiLSTM',
+  a:{alt:'BiLSTM network architecture',n:[{id:'x',x:50,y:120,k:'s',t:'Log line',sub:'50 tokens',w:80},{id:'e',x:150,y:120,s:'t',w:24,h:60,t:'Embedding',sub:'500 × 16'},{id:'f1',x:250,y:70,s:'c',w:30,t:'→',in:1},{id:'f2',x:310,y:70,s:'c',w:30,t:'→',in:1},{id:'f3',x:370,y:70,s:'c',w:30,t:'→',in:1},{id:'b1',x:250,y:170,s:'c',w:30,t:'←',in:1},{id:'b2',x:310,y:170,s:'c',w:30,t:'←',in:1},{id:'b3',x:370,y:170,s:'c',w:30,t:'←',in:1},{id:'dr',x:474,y:120,t:'Dropout',sub:'0.2',w:80},{id:'dn',x:564,y:120,s:'c',w:38,t:'σ',in:1},{id:'o',x:636,y:120,k:'o',t:'anomaly',w:68}],
+   e:[['e','f1'],['e','b1'],['f1','f2'],['f2','f3'],['b3','b2'],['b2','b1'],['f3','dr'],['b3','dr'],['dr','dn'],['dn','o']],cap:[[310,222,'BiLSTM · 128 units']]}},
+ {t:'E-Commerce Growth Intelligence',sub:'SQL and Power BI analytics',dom:'analytics',m:[['R$13.6M','GMV analysed'],['96K+','customers']],repo:'E-Commerce-Growth-Operations-Intelligence',
+  d:'Advanced SQL across orders, customers and products; RFM and cohort segmentation found a 3.12% repeat rate, and a 6-page Power BI dashboard with 20+ DAX measures tracks an 8.11% late-delivery rate.',st:'SQL · Python · Power BI · DAX',arch:'warehouse → BI',
+  a:{alt:'Analytics data model and dashboard flow',n:[{id:'o',x:58,y:44,s:'d',k:'d',t:'orders',sub:'99K+',h:38},{id:'c',x:58,y:122,s:'d',k:'d',t:'customers',sub:'96K+',h:38},{id:'p',x:58,y:200,s:'d',k:'d',t:'products',h:38},{id:'q',x:200,y:122,k:'c',t:'Advanced SQL',w:104},{id:'r',x:340,y:62,t:'RFM segments',w:104},{id:'h',x:340,y:182,t:'Cohorts',sub:'repeat 3.12%',w:104},{id:'b',x:480,y:122,k:'c',t:'Power BI',sub:'6 pages · 20+ DAX',w:110},{id:'k',x:618,y:122,k:'o',t:'Late 8.11%',sub:'KPI tracked',w:86}],
+   e:[['o','q'],['c','q'],['p','q'],['q','r'],['q','h'],['r','b'],['h','b'],['b','k']]}},
+ {t:'Laptop Price Prediction',sub:'Stacking ensemble regression',dom:'ml',m:[['0.889','R²'],['10','models compared']],repo:'Laptop-Price-Prediction',
+  d:'Ten regressors benchmarked on 1,303 laptops; the strongest base models feed a tuned meta-learner in a stacking ensemble.',st:'Python · Scikit-learn · Stacking',arch:'stacked ensemble',
+  a:{alt:'Stacking ensemble architecture',n:[{id:'d',x:58,y:120,s:'d',k:'d',t:'1,303 laptops'},{id:'f',x:180,y:120,t:'Features',sub:'engineered',w:92},{id:'m1',x:320,y:36,t:'KNN',w:104},{id:'m2',x:320,y:92,t:'Decision tree',w:104},{id:'m3',x:320,y:148,t:'Random forest',w:104},{id:'m4',x:320,y:204,t:'Gradient boost',w:104},{id:'s',x:476,y:120,k:'c',t:'Meta-learner',sub:'stacking',w:104},{id:'o',x:610,y:120,s:'c',k:'o',w:60,t:'R² .889',in:1}],
+   e:[['d','f'],['f','m1'],['f','m2'],['f','m3'],['f','m4'],['m1','s'],['m2','s'],['m3','s'],['m4','s'],['s','o']]}}
+];
+const DOM={drone:['Drone autonomy','var(--out)'],cv:['Computer vision','var(--sense)'],ml:['Machine learning','var(--model)'],genai:['GenAI agents','var(--ctrl)'],analytics:['Analytics','var(--data)']};
+const MORE=[['Sales Forecasting & Demand Intelligence','Sales-Forecasting-Demand-Intelligence-System'],['Sales SQL + Power BI','Sales-SQL-Powerbi-Analytics'],['Employee Attrition Prediction','Employee-Attrition-Prediction'],['Trader Sentiment Analysis','trader-sentiment-analysis'],['Football Player Market Value','Player-Market-Price-Estimator'],['House Price Prediction','House-Price-Prediction-using-Linear-Regression-and-Random-Forest']];
+const REC=[['Patent','Dual-Drone Autonomous System','Two drones for disaster relief combining machine learning, computer vision and MAVLink control: one finds survivors, the other delivers aid.'],['NIDAR\'25','Ignite Prize','India\'s premier challenge for autonomous disaster-management drones.'],['Indian Army','39 Gorkha Training Centre','Recognised for training soldiers in autonomous drone operations.'],['Inter IIT 13.0','Pan-IIT Tech Expo','Represented IIT (BHU) at IIT Bombay, 2024.'],['SAE IIT (BHU)','Future Mobility, 1st','First place for autonomous mobility innovation.']];
+const LEAD=[['Joint Secretary','Aero-Modelling Club, IIT (BHU) · 2025–26','Led 4 UAV workshops for 50+ students and built autonomous UAVs for Inter-IIT, e-Yantra, NIDAR and SAE Aero.'],['Event Head','Spardha\'25, IIT (BHU) · 2025–26','Ran operations for 19 sports and 2,000+ participants across a 3-day festival.']];
+const SK=[['ml/','Python, SQL, Scikit-learn, XGBoost, SARIMA, Prophet, SHAP, anomaly detection'],['vision/','PyTorch, TensorFlow, OpenCV, YOLOv5, U-Net, MediaPipe, OCR, BiLSTM'],['autonomy/','PX4, ArduPilot, Pixhawk, ROS 2, MAVLink, Jetson Nano, Raspberry Pi, TFLite'],['deploy/','LangGraph, Ollama, FastAPI, Streamlit, Docker, MLflow, Power BI, MQTT']];
+
+const $=id=>document.getElementById(id);
+$('meta').innerHTML=[['2','internships'],['1','patent'],['17','public repos'],['50+','students mentored']].map(m=>`<div><b>${m[0]}</b><span>${m[1]}</span></div>`).join('');
+const card=(x,isExp)=>`<article class="card pj" data-d="${x.dom||''}" style="--c:${isExp?x.c:DOM[x.dom][1]}">
+ <div class="txt"><span class="dom">${esc(isExp?x.dom:DOM[x.dom][0])}</span><h3>${esc(isExp?x.co:x.t)}</h3><div class="s2">${esc(isExp?x.role+' · '+x.when:x.sub)}</div>
+ <div class="mt">${x.m.map(m=>`<div><b>${esc(m[0])}</b><span>${esc(m[1])}</span></div>`).join('')}</div><p>${esc(x.d)}</p><div class="st">${esc(x.st)}</div>${x.repo?`<a class="gh" href="${D.gh}/${x.repo}" target="_blank" rel="noopener">source on GitHub ↗</a>`:''}</div>
+ <div class="dg"><div class="tag"><span>architecture · <b>${esc(isExp?'system':x.arch)}</b></span><span>forward pass ▸</span></div><div class="scroll">${arch(x.a)}</div></div></article>`;
+$('exp').innerHTML=EXP.map(x=>card(x,1)).join('');
+$('pj').innerHTML=PJ.map(x=>card(x,0)).join('');
+$('fil').innerHTML='<button class="on" data-f="all">all</button>'+Object.entries(DOM).map(([k,v])=>`<button data-f="${k}">${v[0].toLowerCase()}</button>`).join('');
+$('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('fil').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  $('pj').querySelectorAll('.pj').forEach(p=>p.classList.toggle('hide',b.dataset.f!=='all'&&p.dataset.d!==b.dataset.f))});
+$('also').innerHTML='<b>more repos</b>'+MORE.map(m=>`<a href="${D.gh}/${m[1]}" target="_blank" rel="noopener">${esc(m[0])}</a>`).join('')+`<a href="${D.gh}?tab=repositories" target="_blank" rel="noopener">all repositories ↗</a>`;
+$('rc').innerHTML=REC.map(r=>`<div class="card"><span class="k">${esc(r[0])}</span><h3>${esc(r[1])}</h3><p>${esc(r[2])}</p></div>`).join('');
+$('ld').innerHTML=LEAD.map(l=>`<div class="card"><h4>${esc(l[0])}</h4><span class="tag">${esc(l[1])}</span><p>${esc(l[2])}</p></div>`).join('');
+$('sk').innerHTML=SK.map(s=>`<div class="card"><h4>${esc(s[0])}</h4><p>${s[1].split(', ').map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`).join('');
+const secs=[...document.querySelectorAll('main section, section')];
+$('nav').innerHTML=secs.map(s=>`<li><a href="#${s.id}">${s.id}</a></li>`).join('');
+const navA=[...$('nav').querySelectorAll('a')];
+addEventListener('scroll',()=>{let c=-1;secs.forEach((s,i)=>{if(scrollY>=s.offsetTop-120)c=i});navA.forEach((a,i)=>a.classList.toggle('on',i===c))},{passive:true});
+
+/* ---------- hero network ---------- */
+const cv=$('net'),cx=cv.getContext('2d');
+const IN=['Python','PyTorch','OpenCV','XGBoost','ROS 2 · PX4','LangGraph','SQL'],OUT=['Data Scientist','CV Engineer','UAV Engineer'],HID=[9,7];
+let W,H,dpr=Math.min(devicePixelRatio||1,2),L=[],pulses=[];
+function build(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;
+  const narrow=W<520,lx=narrow?76:104,rx=W-(narrow?108:124),cols=[IN.length,...HID,OUT.length];
+  L=cols.map((n,li)=>{const x=lx+(rx-lx)*li/(cols.length-1),pad=H*.08,gap=(H-2*pad)/(n-1||1);return Array.from({length:n},(_,i)=>({x,y:n===1?H/2:pad+gap*i,a:0}))})}
+build();addEventListener('resize',build);
+const COL=['#6aa8ff','#a98bff','#a98bff','#f0c050'];
+let last=0,vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function spawn(){const i=Math.floor(Math.random()*IN.length);let path=[[0,i]];for(let l=1;l<L.length;l++){const n=L[l].length;path.push([l,Math.floor(Math.random()*n)])}pulses.push({path,t:0})}
+function frame(now){requestAnimationFrame(frame);if(!vis)return;const dt=Math.min(50,now-last);last=now;
+  if(!reduce&&Math.random()<.09)spawn();
+  cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+  cx.lineWidth=1;cx.strokeStyle='rgba(255,255,255,.07)';cx.beginPath();
+  for(let l=0;l<L.length-1;l++)for(const a of L[l])for(const b of L[l+1]){cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y)}cx.stroke();
+  pulses=pulses.filter(p=>{p.t+=dt/650;const seg=Math.floor(p.t);if(seg>=p.path.length-1){const[l,i]=p.path[p.path.length-1];L[l][i].a=1;return false}
+    const f=p.t-seg,[l1,i1]=p.path[seg],[l2,i2]=p.path[seg+1],a=L[l1][i1],b=L[l2][i2];a.a=Math.max(a.a,.9);
+    cx.strokeStyle=COL[l2];cx.globalAlpha=.55;cx.lineWidth=1.4;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(a.x+(b.x-a.x)*f,a.y+(b.y-a.y)*f);cx.stroke();
+    cx.globalAlpha=1;cx.fillStyle=COL[l2];cx.beginPath();cx.arc(a.x+(b.x-a.x)*f,a.y+(b.y-a.y)*f,2.6,0,7);cx.fill();return true});
+  cx.globalAlpha=1;
+  L.forEach((layer,li)=>layer.forEach((n,i)=>{n.a*=.965;const r=li===0||li===L.length-1?7:5.5;
+    cx.fillStyle='#11151b';cx.strokeStyle=COL[li];cx.lineWidth=1.4;cx.beginPath();cx.arc(n.x,n.y,r,0,7);cx.fill();cx.stroke();
+    if(n.a>.02){cx.globalAlpha=n.a;cx.fillStyle=COL[li];cx.shadowColor=COL[li];cx.shadowBlur=14;cx.beginPath();cx.arc(n.x,n.y,r-2,0,7);cx.fill();cx.shadowBlur=0;cx.globalAlpha=1}
+    if(li===0){cx.fillStyle='#8a94a0';cx.font='12px IBM Plex Mono, monospace';cx.textAlign='right';cx.fillText(IN[i],n.x-14,n.y+4)}
+    if(li===L.length-1){cx.fillStyle=n.a>.1?'#f0c050':'#e8ecf1';cx.font='500 13.5px IBM Plex Sans, sans-serif';cx.textAlign='left';cx.fillText(OUT[i],n.x+14,n.y+4.5)}}))}
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
